@@ -7,8 +7,11 @@ A real-time webcam hand-tracking demo that lets you draw on screen, erase stroke
 | Action | Trigger |
 
 | **Draw** | Point gesture |
+
 | **Erase** | Fist gesture |
+
 | **Change Color** | Peace sign gesture |
+
 | **Quit** | Press `Q` |
 
 ## Features
