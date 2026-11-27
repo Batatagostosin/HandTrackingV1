@@ -26,4 +26,14 @@ A real-time webcam hand-tracking demo that lets you draw on screen, erase stroke
 - `opencv-python`
 - `mediapipe`
 
+## Setup & Usage
+
+1. Install dependencies:
+
+  `python -m pip install opencv-python mediapipe`
+
+2. Run the demo:
+
+   `python .\hand_trackingV1.py`
+
 This is just the first version, I've been recently looking at this and finding it quite enjoying, defenitely there will be more comming soon!
