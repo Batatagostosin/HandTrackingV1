@@ -36,4 +36,4 @@ A real-time webcam hand-tracking demo that lets you draw on screen, erase stroke
 
 `python .\hand_trackingV1.py`
 
-This is just the first version, I've been recently looking at this and finding it quite enjoying, defenitely there will be more comming soon!
+This is just the first version, I've been recently looking at this and finding it quite enjoying, defenitely there will be more comming soon! ;)
